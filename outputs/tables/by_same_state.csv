@@ -1,0 +1,3 @@
+same_state,orders,late,median_days,p90_days,median_freight,median_price,rate,lower,upper
+False,32705,1898,13,25,17.91,89.9,0.05803394,0.055551459,0.060620237
+True,17086,589,7,15,12.48,74.9,0.034472668,0.03184,0.037314625

@@ -1,0 +1,10 @@
+source,rows,columns,extra_duplicate_rows
+orders,55121,8,0
+customers,55121,5,0
+order_items,62159,7,0
+products,20103,9,0
+sellers,1993,4,0
+geolocation,1000163,5,261831
+order_payments,57954,5,0
+order_reviews,51107,7,0
+translation,71,2,0

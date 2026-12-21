@@ -1,0 +1,161 @@
+1
+00:00:00,000 --> 00:00:05,367
+A customer sees a delivery date at
+checkout. Can a support team spot a
+promise
+
+2
+00:00:05,367 --> 00:00:10,597
+that might be missed, before the parcel
+even ships? Deliver A I investigates
+
+3
+00:00:10,597 --> 00:00:14,657
+that question using historical orders from
+Olist in Brazil.
+
+4
+00:00:15,107 --> 00:00:20,632
+In early customer reviews, timing appeared
+in nearly six hundred messages. Some
+
+5
+00:00:20,632 --> 00:00:26,086
+customers praised early arrivals. A
+mention of time alone tells us very little
+
+6
+00:00:26,086 --> 00:00:28,534
+about whether a promise was broken.
+
+7
+00:00:28,984 --> 00:00:34,369
+We compared calendar dates. An order
+counted as late only when it arrived after
+
+8
+00:00:34,369 --> 00:00:39,686
+the promised day. We kept one record per
+completed order with a known outcome.
+
+9
+00:00:40,136 --> 00:00:45,702
+Here is the working application. The
+dashboard opens on twenty seventeen, with
+
+10
+00:00:45,702 --> 00:00:48,770
+over forty three thousand completed
+orders.
+
+11
+00:00:49,220 --> 00:00:54,335
+Switching to the late rate reveals a sharp
+rise in November. The monthly rate
+
+12
+00:00:54,335 --> 00:00:56,793
+reached twelve point two six percent.
+
+13
+00:00:57,243 --> 00:01:02,944
+Across all development dates, filtering
+for Rio de Janeiro and the bed, bath and
+
+14
+00:01:02,944 --> 00:01:08,645
+table category gives seven hundred seventy
+five orders. Ninety six arrived late.
+
+15
+00:01:09,095 --> 00:01:14,733
+Now open the order assessment. It uses
+only information that should be available
+
+16
+00:01:14,733 --> 00:01:15,578
+at checkout.
+
+17
+00:01:16,028 --> 00:01:21,441
+Choose São Paulo, Friday, and twenty
+calendar days until the original delivery
+
+18
+00:01:21,441 --> 00:01:21,997
+promise.
+
+19
+00:01:22,447 --> 00:01:27,725
+The saved model returns a risk score just
+above zero point zero four seven. It
+
+20
+00:01:27,725 --> 00:01:33,004
+crosses the review threshold, so the
+application suggests checking the record.
+
+21
+00:01:33,454 --> 00:01:38,360
+Changing the weekday to Tuesday puts this
+example below the threshold. Neither
+
+22
+00:01:38,360 --> 00:01:41,442
+result confirms what will happen to the
+shipment.
+
+23
+00:01:41,892 --> 00:01:46,846
+We compared fourteen configurations across
+three chronological validation
+
+24
+00:01:46,846 --> 00:01:52,072
+periods. Logistic regression led on
+average precision. We fixed the model and
+
+25
+00:01:52,072 --> 00:01:55,329
+its threshold before examining the final
+period.
+
+26
+00:01:55,779 --> 00:02:00,898
+On the independent test, the model caught
+about seventy six percent of late
+
+27
+00:02:00,898 --> 00:02:05,402
+deliveries. But only about fifteen percent
+of alerts were correct.
+
+28
+00:02:05,852 --> 00:02:10,585
+That means more than twelve thousand false
+alarms. Automatically warning
+
+29
+00:02:10,585 --> 00:02:14,070
+customers would put many on-time
+deliveries in doubt.
+
+30
+00:02:14,520 --> 00:02:20,203
+The prototype belongs in academic review.
+The next step is to verify checkout
+
+31
+00:02:20,203 --> 00:02:25,887
+records, test newer orders, and ask
+operators which alerts they could act on.
+
+32
+00:02:25,887 --> 00:02:31,644
+This demonstration uses synthetic
+narration. No original interviews or
+surveys
+
+33
+00:02:31,644 --> 00:02:32,456
+took place.

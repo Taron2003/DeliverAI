@@ -1,0 +1,14 @@
+s1|A customer sees a delivery date at checkout. Can a support team spot a promise that might be missed, before the parcel even ships? Deliver A I investigates that question using historical orders from Olist in Brazil.
+s2|In early customer reviews, timing appeared in nearly six hundred messages. Some customers praised early arrivals. A mention of time alone tells us very little about whether a promise was broken.
+s3|We compared calendar dates. An order counted as late only when it arrived after the promised day. We kept one record per completed order with a known outcome.
+overview|Here is the working application. The dashboard opens on twenty seventeen, with over forty three thousand completed orders.
+rate|Switching to the late rate reveals a sharp rise in November. The monthly rate reached twelve point two six percent.
+filter|Across all development dates, filtering for Rio de Janeiro and the bed, bath and table category gives seven hundred seventy five orders. Ninety six arrived late.
+empty|Now open the order assessment. It uses only information that should be available at checkout.
+entry|Choose São Paulo, Friday, and twenty calendar days until the original delivery promise.
+fri|The saved model returns a risk score just above zero point zero four seven. It crosses the review threshold, so the application suggests checking the record.
+tue|Changing the weekday to Tuesday puts this example below the threshold. Neither result confirms what will happen to the shipment.
+s8|We compared fourteen configurations across three chronological validation periods. Logistic regression led on average precision. We fixed the model and its threshold before examining the final period.
+model|On the independent test, the model caught about seventy six percent of late deliveries. But only about fifteen percent of alerts were correct.
+s10|That means more than twelve thousand false alarms. Automatically warning customers would put many on-time deliveries in doubt.
+s15|The prototype belongs in academic review. The next step is to verify checkout records, test newer orders, and ask operators which alerts they could act on. This demonstration uses synthetic narration. No original interviews or surveys took place.

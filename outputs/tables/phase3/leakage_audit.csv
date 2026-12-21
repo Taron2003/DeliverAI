@@ -1,0 +1,28 @@
+field,dtype,availability,definition,missing,use_in_fit
+order_id,string,key,Alignment and duplicate checks only,0,False
+day,datetime64[us],split,"Purchase date as recorded, local calendar assumed",0,False
+actual_day,datetime64[us],blocked,Receipt date for eligibility and maturity only,0,False
+promised_days,int64,ETA,"Promised date minus purchase date, calendar days",0,False
+delivery_days,float64,blocked,Receipt minus purchase date in calendar days,0,False
+delay_days,float64,blocked,Receipt minus promised date in signed calendar days,0,False
+late,int64,target,"1 if actual day exceeds promise day, otherwise 0",0,False
+customer_state,string,destination,Two-letter destination state,0,False
+item_count,int64,basket,"Count of item rows, including repeated products",0,False
+product_count,int64,basket,Distinct products in order,0,False
+seller_count,int64,seller,Distinct sellers in order,0,False
+distance_mean_km,float64,geography,"Item-weighted mean among located lines, km",597,False
+distance_max_km,float64,geography,"Largest located line distance, km",597,False
+located_items,int64,audit,Number of lines with both endpoints,0,False
+same_state_share,float64,seller,Fraction of lines with seller state equal to destination,0,False
+origin_states,int64,seller,Distinct seller states,0,False
+price_brl,float64,basket,"Total line prices, excluding freight, BRL",0,False
+freight_brl,float64,basket,"Total allocated freight on all lines, BRL",0,False
+weight_g,float64,catalog,"Sum of line weights in grams, missing if incomplete",16,False
+volume_cm3,float64,catalog,"Sum of length × height × width in cubic cm, missing if incomplete",16,False
+freight_ratio,float64,basket,"Freight divided by positive price, unitless",0,False
+category,string,catalog,"Modal known line category, alphabetical tie break, English when mapped",904,False
+origin_state,string,seller,"Modal seller state by line, alphabetical tie break",0,False
+month,int32,calendar,Purchase month 1–12,0,True
+weekday,int32,calendar,"Purchase weekday, Monday 0 through Sunday 6",0,True
+period,str,audit,Purchase year-month for trend summaries,0,False
+distance_coverage,float64,audit,Located lines divided by item count,0,False

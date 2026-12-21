@@ -1,0 +1,10 @@
+check,rows
+approval before purchase,0
+carrier before approval,115
+carrier before purchase,0
+receipt before carrier,23
+receipt before approval,12
+receipt before purchase,0
+promise before purchase day,0
+delivered without receipt,2
+approval later than purchase,53744

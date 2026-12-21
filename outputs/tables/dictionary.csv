@@ -1,0 +1,53 @@
+source,field,definition,role,dtype,rows,blank,parse_errors,distinct,availability
+orders,order_id,Order key,key,string,55121,0,0,55121,join only
+orders,customer_id,Order-specific customer key,key,string,55121,0,0,55121,join only
+orders,order_status,Snapshot status,categorical,string,55121,0,0,8,blocked
+orders,order_purchase_timestamp,Checkout proxy,timestamp,datetime64[us],55121,0,0,54822,calendar only
+orders,order_approved_at,Payment approval,timestamp,datetime64[us],55121,81,0,51880,blocked
+orders,order_delivered_carrier_date,Carrier handoff,timestamp,datetime64[us],55121,1319,0,50236,blocked
+orders,order_delivered_customer_date,Customer delivery,timestamp,datetime64[us],55121,1993,0,52657,blocked
+orders,order_estimated_delivery_date,Promised delivery,timestamp,datetime64[us],55121,0,0,335,label and conditional lead time
+customers,customer_id,Order-specific customer key,key,string,55121,0,0,55121,join only
+customers,customer_unique_id,Persistent buyer key,key,string,55121,0,0,53386,join only
+customers,customer_zip_code_prefix,Destination postal prefix,key,string,55121,0,0,13031,join only
+customers,customer_city,Destination city,categorical,string,55121,0,0,3521,conditional reference or basket
+customers,customer_state,Destination state,categorical,string,55121,0,0,27,conditional reference or basket
+order_items,order_id,Parent order,key,string,62159,0,0,54519,join only
+order_items,order_item_id,Line sequence within order,numeric,float64,62159,0,0,21,conditional reference or basket
+order_items,product_id,Catalog key,key,string,62159,0,0,20103,join only
+order_items,seller_id,Merchant key,key,string,62159,0,0,1993,join only
+order_items,shipping_limit_date,Seller dispatch deadline,timestamp,datetime64[us],62159,0,0,52263,blocked
+order_items,price,Line price (BRL),numeric,float64,62159,0,0,4038,conditional reference or basket
+order_items,freight_value,Allocated line freight (BRL),numeric,float64,62159,0,0,5120,conditional reference or basket
+products,product_id,Catalog key,key,string,20103,0,0,20103,join only
+products,product_category_name,Portuguese category,categorical,string,20103,464,0,72,conditional reference or basket
+products,product_name_lenght,Name length (characters),numeric,float64,20103,464,0,63,conditional reference or basket
+products,product_description_lenght,Description length (characters),numeric,float64,20103,464,0,2585,conditional reference or basket
+products,product_photos_qty,Photo count,numeric,float64,20103,464,0,18,conditional reference or basket
+products,product_weight_g,Weight (g),numeric,float64,20103,2,0,1687,conditional reference or basket
+products,product_length_cm,Length (cm),numeric,float64,20103,2,0,99,conditional reference or basket
+products,product_height_cm,Height (cm),numeric,float64,20103,2,0,99,conditional reference or basket
+products,product_width_cm,Width (cm),numeric,float64,20103,2,0,90,conditional reference or basket
+sellers,seller_id,Merchant key,key,string,1993,0,0,1993,join only
+sellers,seller_zip_code_prefix,Origin postal prefix,key,string,1993,0,0,1572,join only
+sellers,seller_city,Origin city,categorical,string,1993,0,0,467,conditional reference or basket
+sellers,seller_state,Origin state,categorical,string,1993,0,0,23,conditional reference or basket
+geolocation,geolocation_zip_code_prefix,Postal prefix,key,string,1000163,0,0,19015,join only
+geolocation,geolocation_lat,Latitude (degrees),numeric,float64,1000163,0,0,717372,conditional reference or basket
+geolocation,geolocation_lng,Longitude (degrees),numeric,float64,1000163,0,0,717615,conditional reference or basket
+geolocation,geolocation_city,City,categorical,string,1000163,0,0,8011,conditional reference or basket
+geolocation,geolocation_state,State,categorical,string,1000163,0,0,27,conditional reference or basket
+order_payments,order_id,Parent order,key,string,57954,0,0,55120,join only
+order_payments,payment_sequential,Payment sequence,numeric,float64,57954,0,0,29,blocked
+order_payments,payment_type,Method,categorical,string,57954,0,0,4,blocked
+order_payments,payment_installments,Installment count,numeric,float64,57954,0,0,22,blocked
+order_payments,payment_value,Payment amount (BRL),numeric,float64,57954,0,0,19393,blocked
+order_reviews,review_id,"Review identifier, may repeat",key,string,51107,0,0,50597,join only
+order_reviews,order_id,Parent order,key,string,51107,0,0,50751,join only
+order_reviews,review_score,Score (1–5),numeric,float64,51107,0,0,5,blocked
+order_reviews,review_comment_title,Free-text heading,text,string,51107,51107,0,0,blocked
+order_reviews,review_comment_message,Free-text comment,text,string,51107,29705,0,19107,blocked
+order_reviews,review_creation_date,Survey creation,timestamp,datetime64[us],51107,0,0,436,blocked
+order_reviews,review_answer_timestamp,Response time,timestamp,datetime64[us],51107,0,0,50524,blocked
+translation,product_category_name,Portuguese category,categorical,string,71,0,0,71,conditional reference or basket
+translation,product_category_name_english,English category,categorical,string,71,0,0,71,conditional reference or basket

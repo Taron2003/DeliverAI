@@ -1,0 +1,20 @@
+measure,before,after
+geolocation state missing or invalid after check,0,0
+geolocation zip missing or invalid after check,0,0
+geo rows after exact deduplication,1000163,738332
+geo rows after bounding box and key checks,738332,738305
+geo prefixes to prefix-state pairs,19011,19019
+customer state missing or invalid after check,0,0
+customer zip missing or invalid after check,0,0
+product_weight_g missing,2,2
+product_length_cm missing,2,2
+product_width_cm missing,2,2
+product_height_cm missing,2,2
+price missing,0,0
+freight_value missing,0,0
+category strings changed (then remaining noncanonical),0,0
+category missing before and after English fallback,465,464
+seller state missing or invalid after check,0,0
+seller zip missing or invalid after check,0,0
+orders with payment then discrepancy above BRL 0.01,49790,178
+review records after scale and timestamp checks,51107,51107

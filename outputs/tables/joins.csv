@@ -1,0 +1,11 @@
+relationship,validation,left_rows,right_rows,result_rows,unmatched_left
+customer geography,many_to_one,55121,19019,55121,151
+orders to customers,one_to_one,49791,55121,49791,0
+product translations,many_to_one,20103,71,20103,465
+items to products,many_to_one,56798,20103,56798,0
+seller geography,many_to_one,1993,19019,1993,26
+items to sellers,many_to_one,56798,1993,56798,0
+items to destinations,many_to_one,56798,49791,56798,0
+orders to basket,one_to_one,49791,49791,49791,0
+audit payments,one_to_one,49791,55120,49791,1
+retrospective ratings,one_to_one,49791,50751,49791,943

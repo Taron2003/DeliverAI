@@ -1,0 +1,3 @@
+followup,orders,late,median_days,p90_days,median_freight,median_price,rate,lower,upper
+96+ full days,31776,1178,10,21,16.67,84.99,0.037072004,0.035049906,0.039206022
+shorter,18015,1309,12,25,16.24,84.99,0.072661671,0.068961464,0.076544094

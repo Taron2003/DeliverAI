@@ -1,0 +1,11 @@
+# Secondary survey comparison
+
+**Original DeliverAI responses collected — 0.** The studies below were conducted by other organizations. Never add their samples together or enter the results into a local participant file.
+
+Study | Published measure | Population and interpretation | Instrument decision
+---|---|---|---
+[S1 Ofcom, 2024](https://www.ofcom.org.uk/siteassets/resources/documents/postal-services/monitoring-reports/2023-2024/pmr-2024-measuring-user-experience-of-parcel-delivery-to-residential-addresses.pdf?v=383937), methodology and key findings | Average overall satisfaction across delivery companies was 78%. A combined delay or delivery failure measure was 35%. | Online survey by Yonder of 4,048 UK residents aged 16+ with recent delivery experience, two waves weighted to population characteristics. A person may receive many parcels. The figures are not complements. | Use a bounded recall window. Separate late receipt, unresolved nonreceipt and general satisfaction.
+[S2 ACSI, 2021–22](https://www.theacsi.org/wp-content/uploads/2022/02/ACSI_RetailAndConsumerShippingStudy2021-22_PR_FINAL1.pdf), online retail results | Online retail satisfaction scored 77 on a 100-point index. | 36,517 customer interviews across the wider US study, not the online retail subgroup alone. This is an index, not a proportion satisfied. | Ask a direct delivery-specific question separately from perceptions of risk alerts. Do not claim ACSI comparability.
+[S3 TIC Domicílios, 2024](https://cetic.br/media/docs/publicacoes/2/20250512120132/tic_domicilios_2024_livro_eletronico.pdf#page=86), p. 86 | 36% of the nonbuying group cited delivery-related issues among reasons for not buying online. | Brazil. A barrier reported by internet users who did not buy online is different from an experienced delay among purchasers. Multiple reasons are possible. | Document exclusion of nonbuyers. Do not generalize to potential customers.
+
+Ofcom and ACSI examine different levels of satisfaction. TIC Domicílios adds a Brazilian perspective on barriers. None measures acceptance of an uncertain checkout warning. That question remains open. An instructor-approved secondary submission could present this comparison and the unadministered instrument together.

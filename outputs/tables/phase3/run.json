@@ -1,0 +1,108 @@
+{
+  "seed": 42,
+  "threshold_reference": 0.5,
+  "inputs": [
+    "month",
+    "weekday"
+  ],
+  "input_hashes": {
+    "calendar_inputs": "a3e368b4c016ad7700cc27fa92790df0c3531d706fcd6034ee3c31e9bed8d59b",
+    "development_eda": "e7f32f72384ffb501718cba3d0b35e66aba2d88ea13d5c313ef72d0f4febbbc1",
+    "folds": "798c2b1668becfd5919cce4e3db8409b5568c0d02a9fc1845f2ac813b7bf8243",
+    "membership": "13caea51480756a92f507603d098041c5cb4b618c1728d46b9bd9a51fd8b30eb"
+  },
+  "versions": {
+    "python": "3.12.4",
+    "sklearn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "threads": 1,
+  "parameters": {
+    "Dummy": {
+      "constant": null,
+      "random_state": 42,
+      "strategy": "prior"
+    },
+    "Logistic regression": {
+      "C": "deprecated",
+      "alpha": 1,
+      "class_weight": null,
+      "dual": "deprecated",
+      "fit_intercept": true,
+      "intercept_scaling": "deprecated",
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "Decision tree": {
+      "categorical_features": null,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 5,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 50,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    },
+    "Random forest": {
+      "bootstrap": true,
+      "categorical_features": null,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 25,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 100,
+      "n_jobs": 1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "Gradient boosting": {
+      "ccp_alpha": 0.0,
+      "criterion": "deprecated",
+      "init": null,
+      "learning_rate": 0.1,
+      "loss": "log_loss",
+      "max_depth": 2,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 25,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "n_estimators": 100,
+      "n_iter_no_change": null,
+      "random_state": 42,
+      "subsample": 1.0,
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "source_hashes": {
+    "modeling.py": "5a80d90dd6a315f23106655867628e40daa81d26de6418e47236838aa89e861f",
+    "evaluation.py": "3c7f287db2abed4cc7c0a23fc6479a4f46121dad34f89152bd31b512d16725b6"
+  },
+  "predictions_sha256": "6df46d1331688827a8174999c67cc090595a30ff13c382863ac0d61611281845"
+}

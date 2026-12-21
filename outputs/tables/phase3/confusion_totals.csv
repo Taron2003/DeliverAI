@@ -1,0 +1,6 @@
+model,tn,fp,fn,tp
+Dummy,36043,0,2026,0
+Logistic regression,36043,0,2026,0
+Decision tree,36043,0,2026,0
+Random forest,36043,0,2026,0
+Gradient boosting,36043,0,2026,0

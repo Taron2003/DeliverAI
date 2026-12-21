@@ -1,0 +1,96 @@
+
+# ==========================================
+# DELIVERAI — GITHUB SUBMISSION
+# ==========================================
+
+# Ignore everything at the project root
+/*
+
+# Required Design Thinking folders
+!/1. Research/
+!/2. Survey/
+!/3. Interviews/
+!/4. Canvases (Empathy Map, Persona)/
+!/5. 5 Whys/
+!/6. Idea & Features/
+!/7. Prototype/
+!/8. Pitch video/
+
+# Required technical folders
+!/app/
+!/data/
+!/notebooks/
+!/outputs/
+!/reports/
+!/src/
+!/tests/
+!/.streamlit/
+
+# Required root files
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/PRODUCT.md
+!/PROJECT_REQUIREMENTS.md
+!/Tools used.docx
+!/FINAL_AUDIT.md
+!/FINAL_CHECKLIST.md
+!/REPRODUCE.md
+!/INVENTORY.csv
+!/START_HERE.md
+
+# ==========================================
+# EXCLUSIONS WITHIN ALLOWED FOLDERS
+# ==========================================
+
+# Python environment and generated caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+
+# Development tools
+.agents/
+.codex/
+.impeccable/
+.taste-skill/
+.vscode/
+.idea/
+
+# Duplicate archives and submission packages
+FINAL_SUBMISSION/
+*.zip
+
+# Original datasets and private holdout records
+/data/raw/
+/data/olist.zip
+/data/processed/phase4/heldout_scores.parquet
+
+# Credentials and secrets
+.env
+.env.*
+secrets.toml
+.streamlit/secrets.toml
+*.pem
+*.key
+kaggle.json
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+*.inspect.ndjson
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Personal oral defense study materials
+/reports/oral_defense.docx
+/reports/oral_defense.pdf
+/reports/oral_defense.md
+

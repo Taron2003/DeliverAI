@@ -1,0 +1,4 @@
+partition,orders,dates,first,last
+development,55121,418,2016-09-04,2018-02-11
+holdout,24764,105,2018-02-12,2018-05-27
+followup_buffer,19556,111,2018-05-28,2018-10-17

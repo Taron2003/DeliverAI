@@ -1,0 +1,16 @@
+fold,model,fit_rows,month_median,weekday_mode,columns,scaled
+1,Dummy,10473,4.0,0.0,9,False
+1,Logistic regression,10473,4.0,0.0,9,True
+1,Decision tree,10473,4.0,0.0,9,False
+1,Random forest,10473,4.0,0.0,9,False
+1,Gradient boosting,10473,4.0,0.0,9,False
+2,Dummy,20498,5.0,0.0,9,False
+2,Logistic regression,20498,5.0,0.0,9,True
+2,Decision tree,20498,5.0,0.0,9,False
+2,Random forest,20498,5.0,0.0,9,False
+2,Gradient boosting,20498,5.0,0.0,9,False
+3,Dummy,31716,7.0,1.0,9,False
+3,Logistic regression,31716,7.0,1.0,9,True
+3,Decision tree,31716,7.0,1.0,9,False
+3,Random forest,31716,7.0,1.0,9,False
+3,Gradient boosting,31716,7.0,1.0,9,False

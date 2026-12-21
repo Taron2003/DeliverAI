@@ -1,0 +1,6 @@
+rule,before,removed,after
+delivered status,55121,1996,53125
+valid actual and promise,53125,2,53123
+receipt after or at purchase,53123,0,53123
+promise 0 to 65 calendar days,53123,109,53014
+label available before holdout,53014,3223,49791

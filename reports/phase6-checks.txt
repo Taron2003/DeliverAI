@@ -1,0 +1,13 @@
+PASS 29 original frozen file hashes
+PASS 01_data_preprocessing_eda.ipynb, 12 executed cells
+PASS 02_machine_learning.ipynb, 14 executed cells
+PASS all 17 instructor headings in order
+PASS 4 editable tables and 5 embedded figures
+PASS reports/technical_report PDF, 17 nonempty pages
+PASS Tools used PDF, 2 nonempty pages
+PASS development inclusion and join count
+PASS development outcomes
+PASS 14 comparison table rows including fold means, variability and times
+PASS final table values, confusion arithmetic and calibration direction
+PASS 15 slide notes, 4 chart series, 2 matching prototype screenshots
+PASS 44 defense questions and 2:33 decoded video with non-silent audio and captions

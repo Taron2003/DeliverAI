@@ -1,0 +1,28 @@
+field,dtype,availability,definition,missing
+order_id,string,key,Alignment and duplicate checks only,0
+day,datetime64[us],split,"Purchase date as recorded, local calendar assumed",0
+actual_day,datetime64[us],blocked,Receipt date for eligibility and maturity only,0
+promised_days,int64,ETA,"Promised date minus purchase date, calendar days",0
+delivery_days,float64,blocked,Receipt minus purchase date in calendar days,0
+delay_days,float64,blocked,Receipt minus promised date in signed calendar days,0
+late,int64,target,"1 if actual day exceeds promise day, otherwise 0",0
+customer_state,string,destination,Two-letter destination state,0
+item_count,int64,basket,"Count of item rows, including repeated products",0
+product_count,int64,basket,Distinct products in order,0
+seller_count,int64,seller,Distinct sellers in order,0
+distance_mean_km,float64,geography,"Item-weighted mean among located lines, km",597
+distance_max_km,float64,geography,"Largest located line distance, km",597
+located_items,int64,audit,Number of lines with both endpoints,0
+same_state_share,float64,seller,Fraction of lines with seller state equal to destination,0
+origin_states,int64,seller,Distinct seller states,0
+price_brl,float64,basket,"Total line prices, excluding freight, BRL",0
+freight_brl,float64,basket,"Total allocated freight on all lines, BRL",0
+weight_g,float64,catalog,"Sum of line weights in grams, missing if incomplete",16
+volume_cm3,float64,catalog,"Sum of length × height × width in cubic cm, missing if incomplete",16
+freight_ratio,float64,basket,"Freight divided by positive price, unitless",0
+category,string,catalog,"Modal known line category, alphabetical tie break, English when mapped",904
+origin_state,string,seller,"Modal seller state by line, alphabetical tie break",0
+month,int32,calendar,Purchase month 1–12,0
+weekday,int32,calendar,"Purchase weekday, Monday 0 through Sunday 6",0
+period,str,audit,Purchase year-month for trend summaries,0
+distance_coverage,float64,audit,Located lines divided by item count,0

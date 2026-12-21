@@ -1,0 +1,10 @@
+{
+  "snapshot": "967e41e04fc306fe604e2a693f488995a8b41e5047418f8a5c8e4abd6deca784",
+  "end": "2018-08-31",
+  "last_purchase": "2018-05-27",
+  "test_start": "2018-02-12",
+  "max_promise_days": 65,
+  "grace_days": 31,
+  "seed": 42,
+  "membership_hash": "0b5fca775e8d8d7c16b871767cecb2c0e67abfb0d169082f6aa87ba73a6817dc"
+}

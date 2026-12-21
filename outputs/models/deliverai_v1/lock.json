@@ -1,0 +1,116 @@
+{
+  "version": "deliverai-1.0",
+  "locked_utc": "2026-12-20T00:05:27.393404+00:00",
+  "code": "lr1",
+  "family": "Logistic",
+  "reason": "Highest mean AP and ROC AUC in the common 45-day protocol. Balanced logistic nearly ties AP but has worse Brier and recall. Forest rf150w has slightly higher mean F1 but weaker AP, AUC and more expense. Keep predeclared gap despite marginally better AP without it, to limit recent-order maturity bias.",
+  "features": [
+    "promised_days",
+    "customer_state",
+    "weekday"
+  ],
+  "schema": {
+    "promised_days": {
+      "min": 0,
+      "max": 65,
+      "unit": "calendar days from checkout to original ETA"
+    },
+    "customer_state": {
+      "values": [
+        "AC",
+        "AL",
+        "AM",
+        "AP",
+        "BA",
+        "CE",
+        "DF",
+        "ES",
+        "GO",
+        "MA",
+        "MG",
+        "MS",
+        "MT",
+        "PA",
+        "PB",
+        "PE",
+        "PI",
+        "PR",
+        "RJ",
+        "RN",
+        "RO",
+        "RR",
+        "RS",
+        "SC",
+        "SE",
+        "SP",
+        "TO"
+      ],
+      "unit": "Brazilian destination state abbreviation"
+    },
+    "weekday": {
+      "min": 0,
+      "max": 6,
+      "unit": "purchase day, Monday=0"
+    }
+  },
+  "threshold": 0.04068013550187844,
+  "decision": "alert when score >= threshold",
+  "threshold_method": "maximize pooled chronological validation F1, higher cutoff breaks ties",
+  "preprocess": "median lead, standardize for logistic only, mode and one-hot state and weekday, ignore unseen",
+  "parameters": {
+    "C": "deprecated",
+    "alpha": 1,
+    "class_weight": null,
+    "dual": "deprecated",
+    "fit_intercept": true,
+    "intercept_scaling": "deprecated",
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "random_state": 42,
+    "solver": "auto",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "balanced": false,
+  "weights": "uniform",
+  "seed": 42,
+  "maturity_days": 45,
+  "train_n": 43289,
+  "last_purchase": "2017-12-28",
+  "max_receipt": "2018-02-10",
+  "training_prevalence": 0.055718542816881884,
+  "split": {
+    "snapshot": "967e41e04fc306fe604e2a693f488995a8b41e5047418f8a5c8e4abd6deca784",
+    "end": "2018-08-31",
+    "last_purchase": "2018-05-27",
+    "test_start": "2018-02-12",
+    "max_promise_days": 65,
+    "grace_days": 31,
+    "seed": 42,
+    "membership_hash": "0b5fca775e8d8d7c16b871767cecb2c0e67abfb0d169082f6aa87ba73a6817dc"
+  },
+  "eligibility": "Frozen holdout purchases, delivered, known ETA and receipt, receipt >= purchase, promise 0..65 days, receipt day <= 2018-08-31",
+  "metrics": "accuracy, precision, recall, F1, AP, ROC AUC, Brier, confusion, 0.50 reference, constant training prior, decile calibration, groups n>=200",
+  "environment": {
+    "python": "3.12.4",
+    "sklearn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "hashes": {
+    "outputs\\tables\\phase4\\search.csv": "903d10f1f49da1ff7accd4a67e44636e815ec9cbcca1540454fa80e0263064af",
+    "outputs\\tables\\phase4\\cv.csv": "b06bac4b0117df013a268865da88c9c637e55c273a0cd85743ad00a78aeb22a5",
+    "outputs\\tables\\phase4\\sensitivity.csv": "4278dc2d9dc6d77a715104e79c463a8aa13ca09d6ca7da45d4eb34e48d605f4f",
+    "outputs\\tables\\phase4\\permutation.csv": "0308a933e475f5c8621268fa9017b093203ff0f71db5b77d0aaa0d914a81b4a9",
+    "data\\processed\\phase4\\lr1.parquet": "6016ddfcfaf4bd3774c297c469264a4a1a4ff5965ce7d63cdd7c561a8b4ca388",
+    "data\\processed\\membership.parquet": "13caea51480756a92f507603d098041c5cb4b618c1728d46b9bd9a51fd8b30eb",
+    "data\\processed\\split.json": "dc3fd25d0cd5c2c62c7efac603e0f7d33e002969d4bfd1b86305939f982c7bde",
+    "data\\processed\\development_eda.parquet": "e7f32f72384ffb501718cba3d0b35e66aba2d88ea13d5c313ef72d0f4febbbc1",
+    "src\\optimization.py": "98a9fd5a064d54644dc9ffe035e0acd375fa14a076f0b47ad0ee93a9e8b2a2f5",
+    "src\\final_evaluation.py": "c6ab84a43968f88b5f53ecb4c71a09555673ed62027e0a7b845c6decc1c185c1",
+    "src\\predict.py": "7eeab7a21de870b19e9a0bda68c7c2901cf38fdc9c9a394aab58e33e48f73163",
+    "src\\phase2.py": "8abde88b98e84f54a8054400440adda68d55b40f5ac6f300955e011423351314"
+  }
+}
